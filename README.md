@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 14 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-01 | 0 | 37 | 6 | 0 | 0 | 30 |
-| 90d | 2026-09-01 | 0 | 55 | 6 | 0 | 0 | 51 |
-| last180d | 2026-06-03 | 2 | 101 | 8 | 2 | 0 | 99 |
-| 360d | 2025-12-05 | 4 | 178 | 9 | 3 | 3 | 180 |
-| last720d | 2024-12-10 | 10 | 209 | 9 | 36 | 6 | 222 |
+| 30d | 2026-11-01 | 0 | 14 | 2 | 0 | 0 | 11 |
+| last60d | 2026-10-02 | 0 | 35 | 5 | 0 | 0 | 30 |
+| 90d | 2026-09-02 | 0 | 55 | 6 | 0 | 0 | 51 |
+| last180d | 2026-06-04 | 2 | 100 | 8 | 2 | 0 | 99 |
+| 360d | 2025-12-06 | 4 | 178 | 9 | 3 | 3 | 180 |
+| last720d | 2024-12-11 | 10 | 209 | 9 | 36 | 6 | 222 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for sqlfmt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:12:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:39:53Z._

@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 15 | 3 | 0 | 0 | 14 |
-| last60d | 2026-10-06 | 0 | 35 | 5 | 0 | 0 | 33 |
-| 90d | 2026-09-06 | 0 | 56 | 7 | 0 | 0 | 54 |
-| last180d | 2026-06-08 | 2 | 103 | 9 | 2 | 0 | 102 |
-| 360d | 2025-12-10 | 4 | 181 | 10 | 3 | 2 | 183 |
-| last720d | 2024-12-15 | 10 | 212 | 10 | 36 | 6 | 225 |
+| 30d | 2026-11-06 | 0 | 14 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 33 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 55 | 7 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 2 | 103 | 9 | 2 | 0 | 0 |
+| 360d | 2025-12-11 | 4 | 181 | 10 | 3 | 2 | 0 |
+| last720d | 2024-12-16 | 10 | 212 | 10 | 35 | 6 | 225 |
 
 ## Release assets
 
@@ -72,6 +72,16 @@ Lowest-scoring checks:
 | [LICENSE](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/LICENSE) | 10.5 KiB | `other` |
 | [shandy_sqlfmt-0.32.0-py3-none-any.whl](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/shandy_sqlfmt-0.32.0-py3-none-any.whl) | 71.0 KiB | `other` |
 | [shandy_sqlfmt-0.32.0.tar.gz](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/shandy_sqlfmt-0.32.0.tar.gz) | 70.5 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/sqlfmt). **7** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.32.0` | ✅ latest |
+| Debian 14 | `0.32.0` | ✅ latest |
+| Homebrew | `0.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -82,4 +92,4 @@ Install metadata for sqlfmt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:21:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:37:37Z._

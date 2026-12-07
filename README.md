@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.32.0` (2026-08-10)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 3
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 597 · **Open PRs**: 10 · **Closed issues**: 217 · **Open issues**: 35 · **Commits**: 645
+- **Releases**: 59 · **Merged PRs**: 599 · **Open PRs**: 10 · **Closed issues**: 217 · **Open issues**: 35 · **Commits**: 647
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 14 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 33 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 55 | 7 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 2 | 103 | 9 | 2 | 0 | 0 |
-| 360d | 2025-12-11 | 4 | 181 | 10 | 3 | 2 | 0 |
-| last720d | 2024-12-16 | 10 | 212 | 10 | 35 | 6 | 225 |
+| 30d | 2026-11-07 | 0 | 16 | 3 | 0 | 0 | 12 |
+| last60d | 2026-10-08 | 0 | 35 | 5 | 0 | 0 | 29 |
+| 90d | 2026-09-08 | 0 | 56 | 7 | 0 | 0 | 50 |
+| last180d | 2026-06-10 | 2 | 104 | 9 | 2 | 0 | 102 |
+| 360d | 2025-12-12 | 4 | 183 | 10 | 3 | 2 | 185 |
+| last720d | 2024-12-17 | 10 | 214 | 10 | 35 | 6 | 227 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for sqlfmt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:37:37Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:32:11Z._

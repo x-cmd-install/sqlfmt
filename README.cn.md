@@ -48,22 +48,22 @@ x install sqlfmt
 
 ## 流行度
 
-- **Star**: 550 · **Fork**: 43 · **开放 issue**: 252 · **贡献者**: 18
+- **Star**: 550 · **Fork**: 44 · **开放 issue**: 252 · **贡献者**: 18
 
 ## 累计统计
 
-- **发布数**: 59 · **已合并 PR**: 599 · **开放 PR**: 10 · **已关闭 issue**: 217 · **开放 issue**: 35 · **提交数**: 647
+- **发布数**: 59 · **已合并 PR**: 600 · **开放 PR**: 10 · **已关闭 issue**: 217 · **开放 issue**: 35 · **提交数**: 648
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 16 | 3 | 0 | 0 | 12 |
-| last60d | 2026-10-08 | 0 | 35 | 5 | 0 | 0 | 29 |
-| 90d | 2026-09-08 | 0 | 56 | 7 | 0 | 0 | 50 |
-| last180d | 2026-06-10 | 2 | 104 | 9 | 2 | 0 | 102 |
-| 360d | 2025-12-12 | 4 | 183 | 10 | 3 | 2 | 185 |
-| last720d | 2024-12-17 | 10 | 214 | 10 | 35 | 6 | 227 |
+| 30d | 2026-11-08 | 0 | 17 | 3 | 0 | 0 | 13 |
+| last60d | 2026-10-09 | 0 | 36 | 5 | 0 | 0 | 30 |
+| 90d | 2026-09-09 | 0 | 57 | 7 | 0 | 0 | 51 |
+| last180d | 2026-06-11 | 2 | 104 | 9 | 2 | 0 | 103 |
+| 360d | 2025-12-13 | 4 | 184 | 10 | 3 | 2 | 186 |
+| last720d | 2024-12-18 | 10 | 215 | 10 | 35 | 6 | 228 |
 
 ## Release 资产
 
@@ -72,16 +72,6 @@ x install sqlfmt
 | [LICENSE](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/LICENSE) | 10.5 KiB | `other` |
 | [shandy_sqlfmt-0.32.0-py3-none-any.whl](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/shandy_sqlfmt-0.32.0-py3-none-any.whl) | 71.0 KiB | `other` |
 | [shandy_sqlfmt-0.32.0.tar.gz](https://github.com/tconbeer/sqlfmt/releases/download/v0.32.0/shandy_sqlfmt-0.32.0.tar.gz) | 70.5 KiB | `native/unknown` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sqlfmt) 上共有 **10** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.32.0` | ✅ latest |
-| Debian 14 | `0.32.0` | ✅ latest |
-| Homebrew | `0.5.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -92,4 +82,4 @@ sqlfmt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:32:11Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:21:18Z._

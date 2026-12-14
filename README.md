@@ -26,7 +26,7 @@ Total: **17,532** lines of code across **215** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.2 / 10**
+Overall score: **4.3 / 10**
 
 Lowest-scoring checks:
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.32.0` (2026-08-10)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-14
 - **Assets in release**: 3
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 600 · **Open PRs**: 12 · **Closed issues**: 217 · **Open issues**: 35 · **Commits**: 648
+- **Releases**: 59 · **Merged PRs**: 601 · **Open PRs**: 12 · **Closed issues**: 217 · **Open issues**: 35 · **Commits**: 649
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 12 | 5 | 0 | 0 | 11 |
-| last60d | 2026-10-14 | 0 | 32 | 5 | 0 | 0 | 27 |
-| 90d | 2026-09-14 | 0 | 52 | 9 | 0 | 0 | 48 |
-| last180d | 2026-06-16 | 2 | 104 | 11 | 2 | 0 | 100 |
-| 360d | 2025-12-18 | 4 | 184 | 12 | 3 | 2 | 175 |
-| last720d | 2024-12-23 | 10 | 215 | 12 | 35 | 6 | 228 |
+| 30d | 2026-11-14 | 0 | 13 | 5 | 0 | 0 | 12 |
+| last60d | 2026-10-15 | 0 | 33 | 5 | 0 | 0 | 28 |
+| 90d | 2026-09-15 | 0 | 53 | 9 | 0 | 0 | 49 |
+| last180d | 2026-06-17 | 2 | 105 | 11 | 2 | 0 | 101 |
+| 360d | 2025-12-19 | 4 | 185 | 12 | 3 | 2 | 176 |
+| last720d | 2024-12-24 | 10 | 216 | 12 | 35 | 6 | 229 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for sqlfmt lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:03Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:05:17Z._

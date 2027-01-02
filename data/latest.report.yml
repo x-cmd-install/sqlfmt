@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.32.0"
   latestRelease: "v0.32.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:57:45Z
+  collectedAt: 2027-01-02T07:35:28Z
 timeline:
   created: 2021-07-19
   lastCommit: 2026-12-28
@@ -30,7 +30,7 @@ language:
 totalBytes: 448362
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 11
     openPR: 6
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 12
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 24
     openPR: 8
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 23
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 46
     openPR: 11
@@ -54,7 +54,7 @@ recent:
     openIssue: 0
     commit: 44
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 103
     openPR: 14
@@ -62,7 +62,7 @@ recent:
     openIssue: 0
     commit: 102
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 4
     mergedPR: 177
     openPR: 15
@@ -70,7 +70,7 @@ recent:
     openIssue: 1
     commit: 177
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 10
     mergedPR: 221
     openPR: 15
@@ -86,7 +86,7 @@ total:
   commit: 654
 ---
 path: /home/runner/.x-repo/github.com/tconbeer/sqlfmt
-collectedAt: 2027-01-01T07:57:45Z
+collectedAt: 2027-01-02T07:35:29Z
 loc:
   Python:
     code: 11355
